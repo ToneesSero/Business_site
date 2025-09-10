@@ -60,7 +60,7 @@ export default function Card({img, title, textAfterTitle, text, description, bgC
             }
             {
                 text
-                ? <h3 ref={cardText}>Expirience</h3>
+                ? <h3 ref={cardText}>{text}</h3>
                 : ''
             }
             {
