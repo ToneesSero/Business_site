@@ -10,7 +10,7 @@ export default function ButtonToUrl({children, withArrow, bgColor, url, ...props
       buttonRef.current.style.backgroundColor = `var(--${bgColor}-button-bg)`
       buttonRef.current.style.color = `var(--${bgColor}-button-font-color)`
     }
-  }, [])
+  }, [bgColor])
  
   return (
     <a href={url} target='_blank' rel="noreferrer noopener">
